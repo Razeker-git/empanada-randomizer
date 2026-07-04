@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sorteador de Empanadas — Bar do Seu Zé</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="stripe"></div>
+
+  <main class="wrap">
+    <header>
+      <h1>🥟 Sorteador de Empanadas</h1>
+      <p class="title-en">Empanada Randomizer</p>
+      <p class="subtitle">Bar do Seu Zé <span class="dot">•</span> Empanaderia do Seu Zé</p>
+    </header>
+
+    <section class="filters">
+      <div class="filter-group" id="categoryGroup">
+        <button class="pill active" data-category="todas">Todas / All</button>
+        <button class="pill" data-category="salgada">Salgadas / Savory</button>
+        <button class="pill" data-category="doce">Doces / Sweet</button>
+      </div>
+      <div class="filter-group" id="tagGroup">
+        <button class="chip" data-tag="vegetariana">🌱 Vegetariana / Vegetarian</button>
+        <button class="chip" data-tag="vegana">🌿 Vegana / Vegan</button>
+        <button class="chip" data-tag="no-lactose">🚫🧀 Sem Lactose / Lactose-Free</button>
+      </div>
+    </section>
+
+    <section class="reel-area">
+      <div class="reel-frame">
+        <div class="reel-mask">
+          <div class="reel-display" id="reelDisplay">
+            <span class="reel-main">Pronto pra girar?</span>
+            <span class="reel-sub">Ready to spin?</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="result-card" id="resultCard">
+        <div class="result-name" id="resultName"></div>
+        <div class="result-name-en" id="resultNameEn"></div>
+        <div class="result-desc" id="resultDesc"></div>
+        <div class="result-desc-en" id="resultDescEn"></div>
+        <div class="result-tags" id="resultTags"></div>
+        <div class="result-price" id="resultPrice"></div>
+      </div>
+
+      <div class="empty-msg" id="emptyMsg">
+        <span>Nenhuma empanada com esses filtros 🥲</span>
+        <span class="empty-msg-en">No empanadas match these filters 🥲</span>
+      </div>
+    </section>
+
+    <button class="spin-btn" id="spinBtn">🎲 Girar / Spin</button>
+    <p class="count" id="countMsg"></p>
+
+    <footer>
+      <p>Cardápio provisório e sujeito a alterações</p>
+      <p class="footer-en">Menu is provisional and subject to change</p>
+      <p class="ig">@empanaderia.doseuze</p>
+    </footer>
+  </main>
+
+  <div class="confetti-layer" id="confettiLayer"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
